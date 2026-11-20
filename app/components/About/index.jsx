@@ -56,7 +56,7 @@ const About = () => {
               </a>
             </li>
             <li>
-              <a href="https://x.com/ImTasnimAnas" target="_blank">
+              <a href="https://x.com/TasnimAnas" target="_blank">
                 <FaSquareXTwitter />
               </a>
             </li>

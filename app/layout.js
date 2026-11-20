@@ -97,8 +97,8 @@ export default function RootLayout({ children }) {
     ],
     sameAs: [
       "https://www.linkedin.com/in/TasnimAnas",
-      "https://x.com/ImTasnimAnas",
-      "https://twitter.com/ImTasnimAnas",
+      "https://x.com/TasnimAnas",
+      "https://twitter.com/TasnimAnas",
       "https://github.com/TasnimAnas",
       "https://scholar.google.com/citations?user=UPwnJoMAAAAJ",
       "https://orcid.org/0009-0007-9391-8732",
@@ -201,8 +201,8 @@ export default function RootLayout({ children }) {
           name="twitter:title"
           content="Tasnim Ur Rahaman Anas — Software Engineer"
         />
-        <meta name="twitter:site" content="@ImTasnimAnas" />
-        <meta name="twitter:creator" content="@ImTasnimAnas" />
+        <meta name="twitter:site" content="@TasnimAnas" />
+        <meta name="twitter:creator" content="@TasnimAnas" />
         <meta
           name="twitter:description"
           content="Explore the portfolio of Tasnim Ur Rahaman Anas, a skilled software engineer and research author specializing in full stack development, back end, and machine learning."
