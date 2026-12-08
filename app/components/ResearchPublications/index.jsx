@@ -10,7 +10,7 @@ const ResearchPublications = () => {
       publication: "Cognitive Computation",
       supervisor: [
         "Dr. Vikas Hassija",
-        "https://scholar.google.co.uk/citations?user=X45MXxsAAAAJ",
+        "https://scholar.google.com/citations?user=X45MXxsAAAAJ",
       ],
       link: "https://link.springer.com/article/10.1007/s12559-025-10531-0",
     },
